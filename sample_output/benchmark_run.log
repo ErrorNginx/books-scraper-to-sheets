@@ -1,0 +1,55 @@
+2026-11-30 08:24:38 INFO    scraper: start: sites=['books', 'quotes'] limit=None rate=1.00 req/s upload=False
+2026-11-30 08:24:38 INFO    scraper: [books] --fresh: saved progress cleared
+2026-11-30 08:24:39 INFO    scraper.http: robots.txt https://books.toscrape.com/robots.txt returned 404 -> no rules, allow-all
+2026-11-30 08:25:04 INFO    scraper.crawler: [books] 25 pages fetched, 18 pending, 57.4 pages/min
+2026-11-30 08:25:29 INFO    scraper.crawler: [books] 50 pages fetched, 14 pending, 58.7 pages/min
+2026-11-30 08:25:54 INFO    scraper.crawler: [books] 75 pages fetched, 10 pending, 59.0 pages/min
+2026-11-30 08:26:19 INFO    scraper.crawler: [books] 100 pages fetched, 6 pending, 59.2 pages/min
+2026-11-30 08:26:44 INFO    scraper.crawler: [books] 125 pages fetched, 2 pending, 59.5 pages/min
+2026-11-30 08:27:09 INFO    scraper.crawler: [books] 150 pages fetched, 19 pending, 59.5 pages/min
+2026-11-30 08:27:34 INFO    scraper.crawler: [books] 175 pages fetched, 15 pending, 59.6 pages/min
+2026-11-30 08:27:59 INFO    scraper.crawler: [books] 200 pages fetched, 11 pending, 59.6 pages/min
+2026-11-30 08:28:24 INFO    scraper.crawler: [books] 225 pages fetched, 7 pending, 59.7 pages/min
+2026-11-30 08:28:49 INFO    scraper.crawler: [books] 250 pages fetched, 3 pending, 59.7 pages/min
+2026-11-30 08:29:14 INFO    scraper.crawler: [books] 275 pages fetched, 20 pending, 59.8 pages/min
+2026-11-30 08:29:39 INFO    scraper.crawler: [books] 300 pages fetched, 16 pending, 59.7 pages/min
+2026-11-30 08:30:04 INFO    scraper.crawler: [books] 325 pages fetched, 12 pending, 59.7 pages/min
+2026-11-30 08:30:29 INFO    scraper.crawler: [books] 350 pages fetched, 8 pending, 59.8 pages/min
+2026-11-30 08:30:54 INFO    scraper.crawler: [books] 375 pages fetched, 4 pending, 59.8 pages/min
+2026-11-30 08:31:19 INFO    scraper.crawler: [books] 400 pages fetched, 21 pending, 59.8 pages/min
+2026-11-30 08:31:44 INFO    scraper.crawler: [books] 425 pages fetched, 17 pending, 59.8 pages/min
+2026-11-30 08:32:09 INFO    scraper.crawler: [books] 450 pages fetched, 13 pending, 59.8 pages/min
+2026-11-30 08:32:34 INFO    scraper.crawler: [books] 475 pages fetched, 9 pending, 59.8 pages/min
+2026-11-30 08:32:59 INFO    scraper.crawler: [books] 500 pages fetched, 5 pending, 59.8 pages/min
+2026-11-30 08:33:24 INFO    scraper.crawler: [books] 525 pages fetched, 1 pending, 59.9 pages/min
+2026-11-30 08:33:49 INFO    scraper.crawler: [books] 550 pages fetched, 18 pending, 59.8 pages/min
+2026-11-30 08:34:14 INFO    scraper.crawler: [books] 575 pages fetched, 14 pending, 59.9 pages/min
+2026-11-30 08:34:39 INFO    scraper.crawler: [books] 600 pages fetched, 10 pending, 59.9 pages/min
+2026-11-30 08:35:04 INFO    scraper.crawler: [books] 625 pages fetched, 6 pending, 59.9 pages/min
+2026-11-30 08:35:29 INFO    scraper.crawler: [books] 650 pages fetched, 2 pending, 59.9 pages/min
+2026-11-30 08:35:54 INFO    scraper.crawler: [books] 675 pages fetched, 19 pending, 59.9 pages/min
+2026-11-30 08:36:19 INFO    scraper.crawler: [books] 700 pages fetched, 15 pending, 59.9 pages/min
+2026-11-30 08:36:44 INFO    scraper.crawler: [books] 725 pages fetched, 11 pending, 59.9 pages/min
+2026-11-30 08:37:09 INFO    scraper.crawler: [books] 750 pages fetched, 7 pending, 59.9 pages/min
+2026-11-30 08:37:34 INFO    scraper.crawler: [books] 775 pages fetched, 3 pending, 59.9 pages/min
+2026-11-30 08:37:59 INFO    scraper.crawler: [books] 800 pages fetched, 20 pending, 59.9 pages/min
+2026-11-30 08:38:24 INFO    scraper.crawler: [books] 825 pages fetched, 16 pending, 59.9 pages/min
+2026-11-30 08:38:49 INFO    scraper.crawler: [books] 850 pages fetched, 12 pending, 59.9 pages/min
+2026-11-30 08:39:14 INFO    scraper.crawler: [books] 875 pages fetched, 8 pending, 59.9 pages/min
+2026-11-30 08:39:39 INFO    scraper.crawler: [books] 900 pages fetched, 4 pending, 59.9 pages/min
+2026-11-30 08:40:04 INFO    scraper.crawler: [books] 925 pages fetched, 21 pending, 59.9 pages/min
+2026-11-30 08:40:29 INFO    scraper.crawler: [books] 950 pages fetched, 17 pending, 59.9 pages/min
+2026-11-30 08:40:54 INFO    scraper.crawler: [books] 975 pages fetched, 13 pending, 59.9 pages/min
+2026-11-30 08:41:19 INFO    scraper.crawler: [books] 1000 pages fetched, 9 pending, 59.9 pages/min
+2026-11-30 08:41:44 INFO    scraper.crawler: [books] 1025 pages fetched, 5 pending, 59.9 pages/min
+2026-11-30 08:42:09 INFO    scraper.crawler: [books] 1050 pages fetched, 0 pending, 59.9 pages/min
+2026-11-30 08:42:09 INFO    scraper: [books] wrote 1000 rows -> output/books.csv
+2026-11-30 08:42:09 INFO    scraper: [quotes] --fresh: saved progress cleared
+2026-11-30 08:42:11 INFO    scraper.http: robots.txt https://quotes.toscrape.com/robots.txt returned 404 -> no rules, allow-all
+2026-11-30 08:42:20 INFO    scraper: [quotes] wrote 100 rows -> output/quotes.csv
+2026-11-30 08:42:20 INFO    scraper: ========================================================================
+2026-11-30 08:42:20 INFO    scraper: site        pages     rows   failed   duration  pages/min
+2026-11-30 08:42:20 INFO    scraper: books        1050     1000        0    1051.4s       59.9
+2026-11-30 08:42:20 INFO    scraper: quotes         10      100        0      11.0s       54.7
+2026-11-30 08:42:20 INFO    scraper: HTTP requests: 1060 (retries: 0)
+2026-11-30 08:42:20 INFO    scraper: ========================================================================

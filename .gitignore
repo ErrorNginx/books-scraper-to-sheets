@@ -15,3 +15,7 @@ output/
 *.sqlite-shm
 logs/
 *.log
+
+# real benchmark output kept in the repo
+!sample_output/*.json
+!sample_output/*.log

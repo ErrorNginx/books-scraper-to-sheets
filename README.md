@@ -34,6 +34,19 @@ site's access rules." No other sites are scraped.
   `output/run_summary.json`.
 - **Tests** (pytest) run offline against saved HTML fixtures.
 
+## Sample output
+
+The [`sample_output/`](sample_output/) folder holds the real output of the
+benchmark run below, so you can look at the data without running anything:
+
+| file | contents |
+|---|---|
+| `books_and_quotes.xlsx` | both tables in one workbook, one tab per site, frozen bold header (same layout the Google Sheets upload produces) |
+| `books.csv` | 1,000 books |
+| `quotes.csv` | 100 quotes |
+| `run_summary.json` | the run summary written by the scraper |
+| `benchmark_run.log` | the full console log of that run |
+
 ## Output columns
 
 | tab | columns |
@@ -61,6 +74,7 @@ scraper/
     books.py    books.toscrape.com
     quotes.py   quotes.toscrape.com
 tests/          pytest + saved HTML fixtures
+sample_output/  real output of the benchmark run (CSV, XLSX, log)
 ```
 
 Flow for one site:
