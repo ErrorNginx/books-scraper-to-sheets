@@ -175,6 +175,16 @@ free from the shared code.
 All numbers below come from real runs on 2026-11-30 (Linux, home internet
 connection, Python 3.12, `RATE_LIMIT_RPS=1.0`, CSV only).
 
+### Full run, uninterrupted
+
+`python -m scraper run --site all --fresh --no-upload`
+
+| site | pages fetched | rows in CSV | failed URLs | retries | duration | pages/min |
+|---|---:|---:|---:|---:|---:|---:|
+| books | 1,050 (50 listing + 1,000 detail) | 1,000 | 0 | 0 | 1,051.4 s | 59.9 |
+| quotes | 10 | 100 | 0 | 0 | 11.0 s | 54.7 |
+| **total** | **1,060** | **1,100** | **0** | **0** | **1,062.4 s (~17.7 min)** | |
+
 ### Interrupt + resume test
 
 The full crawl was started with `--fresh`, stopped with SIGINT (same as
