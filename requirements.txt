@@ -1,0 +1,9 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.1
+tenacity>=8.2
+gspread>=6.0
+google-auth>=2.25
+python-dotenv>=1.0
+pytest>=8.0

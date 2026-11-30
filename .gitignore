@@ -1,0 +1,17 @@
+# secrets
+.env
+*.json
+!tests/fixtures/*.json
+credentials/
+# environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# outputs / state
+output/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+logs/
+*.log
